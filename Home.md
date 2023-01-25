@@ -16,4 +16,3 @@ As a de-coupled CMS, Percussion CMS is designed to publish content from the cont
 
 The [F.A.Q's page](https://github.com/percussion/percussioncms/wiki/faq) contains frequently asked questions.
 
-[How To's page](https://github.com/percussion/percussioncms/wiki/howto/HowTo.md) contains an index of how to style content.
