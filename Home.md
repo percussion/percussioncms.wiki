@@ -8,12 +8,12 @@ Percussion CMS is a de-coupled web content management system (wcms).  The WCMS m
 
 The primary underlying templating language for Percussion CMS is the [Apache Velocity](https://velocity.apache.org/) template engine and language.
 
-As a de-coupled CMS, Percussion CMS is designed to publish content from the conetent repository database, to one or more destination channels, rendered with configured templates, and delivered via one or more content delivery types.  Common delivery types are Database (JDBC publishing), FTPS, SFTP, File, or Amazon S3.  Common delivery formats are Database, HTML, XML, or JSON.
+As a de-coupled CMS, Percussion CMS is designed to publish content from the content repository database, to one or more destination channels, rendered with configured templates, and delivered via one or more content delivery types.  Common delivery types are Database (JDBC publishing), FTPS, SFTP, File, or Amazon S3.  Common delivery formats are Database, HTML, XML, or JSON.
 
 ## Top Links
 
-[Installation and Upgrade](/installation/Installation.md)
+[Installation and Upgrade](installation/Installation.md)
 
-The F.A.Q's page contains frequently asked questions.
+The [F.A.Q's page](faq/FAQ.md) contains frequently asked questions.
 
-How To's page contains an index of how to style content.
+[How To's page](howto/Index.md) contains an index of how to style content.
