@@ -12,4 +12,6 @@
 
 [Comments & Comments Form](https://github.com/percussion/percussioncms/wiki/Comments-Widget)
 
+[Event](https://github.com/percussion/percussioncms/wiki/Event-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
