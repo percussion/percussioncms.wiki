@@ -8,4 +8,6 @@
 
 [Calendar](https://github.com/percussion/percussioncms/wiki/Calendar-Widget)
 
+[Category List](https://github.com/percussion/percussioncms/wiki/Category-List-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
