@@ -118,13 +118,11 @@ Optional. Width of this Flash asset. Overrides the default width. The system sto
 
 **Flash Player Version** 
 
-Required. Minimum version of the Flash Player required to display this Flash asset. You can change this field when you upload the file. (Default is 10.)**\
-**
+Required. Minimum version of the Flash Player required to display this Flash asset. You can change this field when you upload the file. (Default is 10.)
 
 Widget Style Properties
 -----------------------
 
 **CSS Root Class** 
 
-Text Box for entering the name of a CSS class that customizes the format of the file. Your site designer can supply you with the name of the class.**\
-**
+Text Box for entering the name of a CSS class that customizes the format of the file. Your site designer can supply you with the name of the class.
