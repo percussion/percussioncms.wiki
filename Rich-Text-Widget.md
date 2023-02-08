@@ -1,6 +1,4 @@
 The Rich Text widget enables you to include fully formatted text with images and links on your website. This is the most common widget type as it provides a familiar editing experience for users that are not accustomed to viewing or editing in HTML.
-
-## Widget Content Properties
   
 ### Formatting Text
 
