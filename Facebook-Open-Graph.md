@@ -6,6 +6,7 @@ Back in 2008, Facebook launched Facebook Connect. Its those little blue Facebook
 Facebook Connect allows people to sign in to an external website using their Facebook account.\
 In April of 2010, Facebook launched it's "Open Graph" API. What this platform does is let you do much, much more than just connect your site to Facebook.\
 Facebook Social Plugins\
+
 With the new API comes several new plug-ins that you can reasonably easily drop into your site. The new plugins are:
 
 -   Like Button
@@ -18,10 +19,12 @@ With the new API comes several new plug-ins that you can reasonably easily drop 
 -   Live Stream\
 
 The idea behind the plugins is that you can include them on your pages easily, and make your pages social "objects" part of the Facebook Open Graph. Translation: Your pages become more closely integrated with Facebook - even to the point of becoming extended Facebook pages hosted on your domain!\
+
 **The "Like" Button**\
 One of the most interesting and possibly useful new Social plugin from Facebook is the new version of the "Like Button". The "Like" button turns any of your pages into a Facebook "Fan" page, but hosted on your website.\
 When people visiting your page click on the new version of the "Like" button, they become "fans" of the page. This means that the link is shared with their network on facebook, and also you are now able to add content to their Facebook News Feed.\
 That's powerful stuff! On a good note, anyone who comes to your site and "Likes" a page automatically becomes a fan, and you can send them content in their News Feed from then on.\
+
 On the downside, anyone who comes to your site and "Likes" a page automatically becomes a fan, and you can send them content in their News Feed from then on. From the users point of view, they will probably not be aware that they are implicitly giving you this permission, so you need to treat this capability with great respect until Facebook creates controls for users to deal with this functionality.
 
 App Development
