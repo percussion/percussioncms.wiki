@@ -16,6 +16,7 @@ With the new API comes several new plug-ins that you can reasonably easily drop 
 -   Face pile
 -   Comments
 -   Live Stream\
+
 The idea behind the plugins is that you can include them on your pages easily, and make your pages social "objects" part of the Facebook Open Graph. Translation: Your pages become more closely integrated with Facebook - even to the point of becoming extended Facebook pages hosted on your domain!\
 **The "Like" Button**\
 One of the most interesting and possibly useful new Social plugin from Facebook is the new version of the "Like Button". The "Like" button turns any of your pages into a Facebook "Fan" page, but hosted on your website.\
@@ -45,7 +46,7 @@ Below are the steps to create facebook account App ID and general development cy
 Register
 --------
 
-In order for your app to access any of facebok products or APIs, you must first convert your Facebook account to a Developer Account and register your app using the App Dashboard. You can do this at [developers.facebook.com](https://developers.facebook.com/). Registration creates an App ID.
+In order for your app to access any of facebook products or APIs, you must first convert your Facebook account to a Developer Account and register your app using the App Dashboard. You can do this at [developers.facebook.com](https://developers.facebook.com/). Registration creates an App ID.
 
 ![facebook widget setup steps](https://help.percussion.com/Assets/help.percussion.com/widgets/facebook-widget-setup-img-1.png "facebook widget setup steps")
 
