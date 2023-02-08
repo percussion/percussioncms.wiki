@@ -34,7 +34,7 @@ Once you have selected a date, the calendar control automatically closes and the
 
 **Results Page** - Select the page that will render the list of pages matching the category when clicked. 
 
-**Shared Asset:**Check to box at the bottom to make this Asset a Shared Asset.
+**Shared Asset** - Check to box at the bottom to make this Asset a Shared Asset.
 
 ### Widget Style Properties
 
