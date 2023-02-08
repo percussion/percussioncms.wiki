@@ -19,10 +19,10 @@ In the **Content **tab, you can adjust the following settings:
 
 **File** - Click the Browse button to open a dialog that enables you to search for and select a file from your local hard drive. 
 
-**Alt text **- The alt text to use for the asset.  Note: this is only set when the file type is an image type. Also, the field is only used when linking to the image via a [manged link](https://help.percussion.com/percussion-cm1/manage-content/managed-links/ "Managed Links").
+**Alt text** - The alt text to use for the asset.  Note: this is only set when the file type is an image type. Also, the field is only used when linking to the image via a [manged link](https://help.percussion.com/percussion-cm1/manage-content/managed-links/ "Managed Links").
 
-Once you upload the file, the asset meta-data (folder path, filename, file type) will be auto-populated.**\
-**
+Once you upload the file, the asset meta-data (folder path, filename, file type) will be auto-populated.\
+
 
 **Analytics Tracking Tag** - This is an optional list of URL parameters to add to the system generated links to this File on the website. For example if you are using [Google's Campaign URL Builder](https://ga-dev-tools.appspot.com/campaign-url-builder/ "Google's Campaign URL Builder")  to track a File Asset, you would copy everything after the ? on the url and paste those values into the Analytics Tracking Tag field.
 
