@@ -24,4 +24,4 @@ To add a file auto list to a template:
 
 **CSS Root Class** - A text box in which you can enter a CSS class that you want to apply to the rendered content. Your site designer can provide you with the class name.  This can be configured from the Template's Style tab and editing the widget's properties from here.
 
-**CSS File List Class - **A text box in which you can enter a CSS class that you want to apply to the Page Auto List itself. Your site designer can provide you with the class name.  This can be configured from the Template's Style tab and editing the widget's properties from here.
+**CSS File List Class** - A text box in which you can enter a CSS class that you want to apply to the Page Auto List itself. Your site designer can provide you with the class name.  This can be configured from the Template's Style tab and editing the widget's properties from here.
