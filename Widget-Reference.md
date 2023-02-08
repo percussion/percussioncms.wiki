@@ -18,4 +18,6 @@
 
 [File](https://github.com/percussion/percussioncms/wiki/File-Widget)
 
+[File Auto-List](https://github.com/percussion/percussioncms/wiki/File-Auto-List-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
