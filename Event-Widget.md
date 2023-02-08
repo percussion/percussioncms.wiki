@@ -11,7 +11,7 @@ You can control which fields appear in the event widget editor and the format of
 
 You can choose to include or exclude any of the following fields :
 
--   **Title **
+-   **Title**
 -   **Summary** 
 -   **Description** 
 -   **Location** 
