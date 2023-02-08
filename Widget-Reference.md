@@ -22,4 +22,6 @@
 
 [Flash](https://github.com/percussion/percussioncms/wiki/Flash)
 
+[Form](https://github.com/percussion/percussioncms/wiki/Form-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
