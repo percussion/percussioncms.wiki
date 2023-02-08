@@ -13,7 +13,7 @@ In the **Layout tab,** you can check the box to **open link in new window** - 
 File Widget Editor
 ------------------
 
-In the **Content **tab, you can adjust the following settings:
+In the **Content** tab, you can adjust the following settings:
 
 **Link Text** - Text of the link that opens the file.
 
