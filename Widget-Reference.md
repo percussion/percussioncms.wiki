@@ -10,6 +10,6 @@
 
 [Category List](https://github.com/percussion/percussioncms/wiki/Category-List-Widget)
 
-[Comments](https://github.com/percussion/percussioncms/wiki/Comments-Widget)
+[Comments & Comments Form](https://github.com/percussion/percussioncms/wiki/Comments-Widget)
 
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
