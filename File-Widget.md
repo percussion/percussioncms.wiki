@@ -26,7 +26,7 @@ Once you upload the file, the asset meta-data (folder path, filename, file type)
 
 **Analytics Tracking Tag** - This is an optional list of URL parameters to add to the system generated links to this File on the website. For example if you are using [Google's Campaign URL Builder](https://ga-dev-tools.appspot.com/campaign-url-builder/ "Google's Campaign URL Builder")  to track a File Asset, you would copy everything after the ? on the url and paste those values into the Analytics Tracking Tag field.
 
-In the following example, we are tracking a Campaign Source of **help**, a Campaign Medium of **web, **a Campaign Name of **cm153newfeature**, and a Campaign Keyword of **clicktrack**.
+In the following example, we are tracking a Campaign Source of **help**, a Campaign Medium of **web,** a Campaign Name of **cm153newfeature**, and a Campaign Keyword of **clicktrack**.
 
 ?utm_source=**help**&utm_medium=**web**&utm_campaign=**cm153newfeature**&utm_term=**clicktrack**
 
