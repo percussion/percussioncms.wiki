@@ -16,4 +16,6 @@
 
 [Facebook Open Graph](https://github.com/percussion/percussioncms/wiki/Facebook-Open-Graph)
 
+[File](https://github.com/percussion/percussioncms/wiki/File-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
