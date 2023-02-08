@@ -1,8 +1,8 @@
 Using Percussion's blog capabilities, you can easily create a blog with the ability to have multiple content contributors. Percussion's blog capability is comprised of pre-configured content types and auto-lists.  The advantage of managing your blog in your CMS (versus a dedicated blogging tool) is that you can have a more consistent design experience, out-of-the-box workflow capabilities, a reusable content library, and single editing experience for content contributors. Setting a blog up can be done rapidly and consists of the following steps:
 
-    Design Blog Templates
-    Set up Blog Definition
-    Create Blog Posts
+   * Design Blog Templates
+   * Set up Blog Definition
+   * Create Blog Posts
 
 ## Design Blog Templates
 
@@ -20,15 +20,15 @@ Create your blog templates as described in the topic [Defining Template Content]
 
 Blog widgets allows you to enable or disable the display of several fields. To configure the content displayed:
 
-    Open the template
-    On the Layout tab, click the Configure button on the Blog post or Blog list widget
-    Expand the Properties section and make edits as desired. 
+   1. Open the template
+   2. On the Layout tab, click the Configure button on the Blog post or Blog list widget
+   3. Expand the Properties section and make edits as desired. 
 
 There are a couple of fields of note:
 
-    If you are not using Percussion's comment moderation feature, then disable the comments field even if you are using a third party such as Disqus. 
-    If you do not intend to configure Categories, disable that field. 
-    Make sure that your configuration between your Blog List and Blog Post is synchronized and uses consistent terminology
+   * If you are not using Percussion's comment moderation feature, then disable the comments field even if you are using a third party such as Disqus. 
+   * If you do not intend to configure Categories, disable that field. 
+   * Make sure that your configuration between your Blog List and Blog Post is synchronized and uses consistent terminology
 
 Blog Lists provide RSS capabilities. For more detail on Percussion's RSS feed feature, see [Creating and Using RSS Feeds](https://help.percussion.com/percussion-cm1/manage-content/blogs/creating-and-using-rss-feeds/). 
 
@@ -36,13 +36,13 @@ Blog Lists provide RSS capabilities. For more detail on Percussion's RSS feed fe
 
 Creating a blog is done through a wizard on the Percussion Dashboard.  The blog will be inserted into your navigation hierarchy. Once the blog is created you can manage the location of the blog in the same way you [manage your site navigation](https://help.percussion.com/percussion-cm1/design/navigation/).  
 
-    Add the Blog gadget to your Dashboard, drag it onto your Dashboard.
-    On the Blog gadget, click the create new blog button.
-    Select where the blog will be located in the site navigation hierarchy
-    In Blog link text, enter the text that you want to appear in links to the blog in the site navigation.
-    Modify the Blog Name as desired. This field controls how the blog directory will appear in the URL.
-    On the second page of the New Blog wizard, select the templates you created for the Blog Post and Blog List.
-    Click Finish.
+   1. Add the Blog gadget to your Dashboard, drag it onto your Dashboard.
+   2. On the Blog gadget, click the create new blog button.
+   3. Select where the blog will be located in the site navigation hierarchy
+   4. In Blog link text, enter the text that you want to appear in links to the blog in the site navigation.
+   5. Modify the Blog Name as desired. This field controls how the blog directory will appear in the URL.
+   6. On the second page of the New Blog wizard, select the templates you created for the Blog Post and Blog List.
+   7. Click Finish.
 
 ## Create Blog Posts
 
@@ -50,19 +50,19 @@ Now that your blog has been designed and created, you can begin to create blog p
  
 ### Creating Blog Posts through the Gadget
 
-    Access the Blog gadget on the Dashboard. The blog name now appears in the Blogs gadget. 
-    Click the down arrow next to the blog name and choose View Posts.
-    Click the Create New Post button.
-    Enter the Post Title and Post Name. The post name is the URL of the page. 
-    Click Save.
+   1. Access the Blog gadget on the Dashboard. The blog name now appears in the Blogs gadget. 
+   2. Click the down arrow next to the blog name and choose View Posts.
+   3. Click the Create New Post button.
+   4. Enter the Post Title and Post Name. The post name is the URL of the page. 
+   5. Click Save.
 
 This opens an empty blog post page. Once you have created and saved your blog post, you can preview the Blog List page to see how it is dynamically updated as new posts are created. 
 
 ### Creating Blog Posts through the Home page
 
-    On the Contributor Home, click the Add New button.
-    Enter the Blog Post Title and Blog Post File Name. 
-    Click Next. 
+   1. On the Contributor Home, click the Add New button.
+   2. Enter the Blog Post Title and Blog Post File Name. 
+   3. Click Next. 
 
 This opens an empty blog post page. Once you have created and saved your blog post, you can preview the Blog List page to see how it is dynamically updated as new posts are created. 
 
