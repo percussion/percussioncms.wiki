@@ -14,4 +14,6 @@
 
 [Event](https://github.com/percussion/percussioncms/wiki/Event-Widget)
 
+[Facebook Open Graph](https://github.com/percussion/percussioncms/wiki/Facebook-Open-Graph)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
