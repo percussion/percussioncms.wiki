@@ -32,4 +32,6 @@
 
 [Image Slider](https://github.com/percussion/percussioncms/wiki/Image-Slider-Widget)
 
+[Image Auto-List](https://github.com/percussion/percussioncms/wiki/Image-Auto-List-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
