@@ -24,4 +24,6 @@
 
 [Form](https://github.com/percussion/percussioncms/wiki/Form-Widget)
 
+[HTML](https://github.com/percussion/percussioncms/wiki/HTML-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
