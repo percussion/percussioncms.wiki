@@ -1,4 +1,4 @@
-The iFrame Widget allows you to embed a fully-formed HTML page (including <!doctype>, <html>, <head>, and <body> tags) into a CM1 page. This practice is often referred to as "client-side integration." (**Note:** To embed an HTML fragment that does not include the <!doctype>, <html>, <head>, and <body> tags, use the HTML Widget.)\
+The iFrame Widget allows you to embed a fully-formed HTML page (including <!doctype>, \<html>, \<head>, and \<body> tags) into a CM1 page. This practice is often referred to as "client-side integration." (**Note:** To embed an HTML fragment that does not include the <!doctype>, \<html>, \<head>, and \<body> tags, use the HTML Widget.)\
 The application at the specified URL generates the content of the widget. Therefore, you cannot edit the content in Percussion.
 
 Use this widget to embed output from remote web applications, such as those that run in PHP, ASP, or JSP.  You cannot see the results returned from the remote application while in edit mode. You must preview the page to see the page that includes the embedded PHP application.
