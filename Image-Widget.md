@@ -37,7 +37,7 @@ You use the widget editor only when you want to upload a file from you local com
 
 **Image** - Select the image from your local computer or network that you want to upload.  Once it has been uploaded the image will display and you can resize the image and thumbnail. If you selected the wrong image, you can click on the "upload an image" link again to select a different image.
 
-**Select Folder Path: **Select the destination folder path in which to upload the image to. This dialog only appears when adding content to a new image widget.
+**Select Folder Path:** Select the destination folder path in which to upload the image to. This dialog only appears when adding content to a new image widget.
 
 In the Meta-data section, you can also designate the default link text that is used when linking to this asset in a page. the folder name and file path will be displayed once the asset is saved. 
 
