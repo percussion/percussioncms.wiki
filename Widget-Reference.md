@@ -30,4 +30,6 @@
 
 [Image](https://github.com/percussion/percussioncms/wiki/Image-Widget)
 
+[Image Slider](https://github.com/percussion/percussioncms/wiki/Image-Slider-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
