@@ -26,4 +26,6 @@
 
 [HTML](https://github.com/percussion/percussioncms/wiki/HTML-Widget)
 
+[Iframe](https://github.com/percussion/percussioncms/wiki/Iframe-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
