@@ -34,4 +34,6 @@
 
 [Image Auto-List](https://github.com/percussion/percussioncms/wiki/Image-Auto-List-Widget)
 
+[JQuery](https://github.com/percussion/percussioncms/wiki/JQuery-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
