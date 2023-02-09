@@ -1,4 +1,4 @@
-The HTML Widget allows you to place your own HTML content fragment directly into a page. While other Percussion Widgets generate HTML based on the content you enter, the HTML Widget allows you to directly enter HTML, or paste in HTML from local or third party sources. When the page is rendered, the HTML fragment is also rendered. Note that the page already has **<!DOCTYPE>, <HTML>, <BODY>,** and **<HEAD>** tags, so your HTML fragment should not include these tags or it may not render.
+The HTML Widget allows you to place your own HTML content fragment directly into a page. While other Percussion Widgets generate HTML based on the content you enter, the HTML Widget allows you to directly enter HTML, or paste in HTML from local or third party sources. When the page is rendered, the HTML fragment is also rendered. Note that the page already has **<!DOCTYPE>, \<HTML>, \<BODY>,** and **\<HEAD>** tags, so your HTML fragment should not include these tags or it may not render.
 
 ![html content config](https://help.percussion.com/Assets/uploads/images/html_content_config.JPG)
 
@@ -13,7 +13,7 @@ You can use this widget in a variety of ways. Here are a few examples:
 Creating Managed Links in an HTML Widget
 ----------------------------------------
 
-Users have the ability to create managed links in an HTML Widget for <a href> and <img> tags. The benefit of this is that assets or pages can be moved without the fear of broken links on the pages that use them.  Once a link is managed in Percussion, a page can be moved or renamed and the link will remain intact pointing to the correct object.
+Users have the ability to create managed links in an HTML Widget for \<a href> and \<img> tags. The benefit of this is that assets or pages can be moved without the fear of broken links on the pages that use them.  Once a link is managed in Percussion, a page can be moved or renamed and the link will remain intact pointing to the correct object.
 
 To create a managed link:
 
@@ -23,7 +23,7 @@ To create a managed link:
 
 3\. Create the link, inserting the perc-managed attribute as shown below:
 
-<a href="/Sites/Sample/folder-name/page-name" perc-managed="true">Link text</a>
+\<a href="/Sites/Sample/folder-name/page-name" perc-managed="true">Link text</a>
 
 Once you save the HTML widget, the system will process the link and assign it an ID so that the next time you view the link it will display as follows:
 
