@@ -1,0 +1,1 @@
+See complete setup Guide on [Registration ](https://help.percussion.com/percussion-cm1/site-administration/secure-sites/ "Registration steps")here.
