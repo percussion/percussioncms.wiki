@@ -4,7 +4,7 @@ The Archives Widget is used for displaying a historical summary of your blog pos
 
 In the Finder, select the page or template you want to add the Archives widget to. Open the Layout tab, select the Add Widget drop down menu and drag the Archives Widget into the region you want to add it to. You can then configure the widget by clicking the wrench icon on the widget where you can select the layout and the number entries to show. The locale determines the format and language used for dates displayed on the page. 
 
-![Archive list widget layoout properties](https://help.percussion.com/Assets/community/help.percussion.com/percussion-cm1/manage-content/archivewidget.png)
+![Archive list widget layoout properties](/images/archivewidget.png)
 
 ### Using the Archives Widget
 
