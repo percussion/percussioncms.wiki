@@ -8,7 +8,7 @@ Below are the steps to configure the Image Slider Widget : 
 
 3) Select the configure icon to edit the Image Slider widget properties.
 
-![Image Slider configuration](https://help.percussion.com/Assets/help.percussion.com/widgets/image-slider-image-1.PNG "Image Slider") 
+![Image Slider configuration](images/image-slider-image-1.PNG "Image Slider") 
 
 4) Click OK to save and close the configure widget properties window.
 
@@ -16,7 +16,7 @@ Below are the steps to configure the Image Slider Widget : 
 
 6) Open the Content tab, select the edit icon to edit the Image Slider widget content.
 
-![Image  Slider setup](https://help.percussion.com/Assets/help.percussion.com/widgets/image-slider-image-2.PNG "Image  Slider setup")
+![Image  Slider setup](images/image-slider-image-2.PNG "Image  Slider setup")
 
 7) Enter the details.
 

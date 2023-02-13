@@ -1,6 +1,6 @@
 The jQuery-UI widget provides the ability for the Site designer to add support for jQuery-UI to a Percussion Site, and to have fine control over the version of jQuery-UI that is used on the published website. This is the recommended technique for adding jQuery-UI to a Site.  When Percussion's templating engine sees the jQuery-UI widget on a template or page, the page will be rendered based on the settings configured in the layout properties of the widget.
 
-![jquery ui widget](https://help.percussion.com/Assets/help.percussion.com/widgets/jquery-ui-widget.PNG "jquery ui widget")
+![jquery ui widget](images/jquery-ui-widget.PNG "jquery ui widget")
 
 ### UPDATING EXISTING SITES TO USE THE JQUERY-UI WIDGET
 
@@ -16,7 +16,7 @@ The jQuery-UI widget provides the ability for the Site designer to add support f
 
 ### LAYOUT PROPERTIES
 
-![jquery ui widget configuration](https://help.percussion.com/Assets/help.percussion.com/widgets/jquery-ui-widget-2.PNG "jquery ui widget")
+![jquery ui widget configuration](images/jquery-ui-widget-2.PNG "jquery ui widget")
 
 | **Property Name** | **Default Value** | **Description** |
 | jQuery-UI location |

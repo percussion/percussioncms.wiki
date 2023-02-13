@@ -7,7 +7,7 @@ Auto-lists rely upon the Percussion DTS to update pages dynamically.  When a pa
 Widget Configuration Properties (Layout Tab)
 --------------------------------------------
 
-![Page Auto List Properties Window](https://help.percussion.com/Assets/images/page-auto-list-props.PNG "Page Auto List Properties")
+![Page Auto List Properties Window](images/page-auto-list-props.PNG "Page Auto List Properties")
 
 **Max list length** -- Maximum number of page links that can appear in the list. If no value is entered, all pages that match the auto-list criteria will be displayed.
 
@@ -45,7 +45,7 @@ Widget Configuration Properties (Layout Tab)
 Widget Editor** (Content Tab)**
 -------------------------------
 
-**![Page Auto List Results Criteria](https://help.percussion.com/Assets/images/page-auto-list-criteria.PNG "Page Auto List Criteria")**
+**![Page Auto List Results Criteria](images/page-auto-list-criteria.PNG "Page Auto List Criteria")**
 
 The Widget content editor allows you to define the criteria that is used to display the page auto-list. 
 

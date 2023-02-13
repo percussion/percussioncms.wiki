@@ -19,7 +19,7 @@ Below are the steps to setting up Twitter Cards.
 
 3) Select the configure icon to edit the Twitter Cards widget properties.
 
-![Twitter image](https://help.percussion.com/Assets/help.percussion.com/widgets/twitter-widget-image-1.PNG "Twitter image")
+![Twitter image](images/twitter-widget-image-1.PNG "Twitter image")
 
 4) Click OK to save and close the configure widget properties window.
 
@@ -27,7 +27,7 @@ Below are the steps to setting up Twitter Cards.
 
 6) Open the Content tab, select the configure icon to edit the Twitter Cards widget properties.
 
- ![Twitter content image Widget](https://help.percussion.com/Assets/help.percussion.com/widgets/twitter-widget-image-2.PNG "Twitter content image Widget")
+ ![Twitter content image Widget](images/twitter-widget-image-2.PNG "Twitter content image Widget")
 
 **Widget Style Properties**\
 **CSS Root Class** - A text box in which you can enter a CSS class that you want to apply to the rendered content. Your site designer can provide you with the class name. This can be configured from the Template's Style tab and editing the widget's properties from here.

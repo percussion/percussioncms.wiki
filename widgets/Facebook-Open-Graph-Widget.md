@@ -51,7 +51,7 @@ Register
 
 In order for your app to access any of facebook products or APIs, you must first convert your Facebook account to a Developer Account and register your app using the App Dashboard. You can do this at [developers.facebook.com](https://developers.facebook.com/). Registration creates an App ID.
 
-![facebook widget setup steps](https://help.percussion.com/Assets/help.percussion.com/widgets/facebook-widget-setup-img-1.png "facebook widget setup steps")
+![facebook widget setup steps](images/facebook-widget-setup-img-1.png "facebook widget setup steps")
 
 ### App ID
 
@@ -66,7 +66,7 @@ Scenarios and Products
 
 After you register your app, you have the option of choosing one or more scenarios. Selecting a scenario adds the products related to the scenario. After you confirm your scenarios, the added products appear on the left side and the product documentation appears on the right side.
 
-![facebook open Graph setup](https://help.percussion.com/Assets/help.percussion.com/widgets/facebook-widget-setup-img-3.png "facebook open Graph setup")
+![facebook open Graph setup](images/facebook-widget-setup-img-3.png "facebook open Graph setup")
 
 Roles
 -----
@@ -78,26 +78,26 @@ App Review
 
 Before you can switch your app to live mode, you may have to go through [App Review](https://developers.facebook.com/docs/apps/review). The process allows facebook to verify who you are and how you will be using the data that your app will be accessing.
 
-![facebook open Graph setup](https://help.percussion.com/Assets/help.percussion.com/widgets/facebook-widget-setup-img-4.png "facebook open Graph setup")
+![facebook open Graph setup](images/facebook-widget-setup-img-4.png "facebook open Graph setup")
 
 Live Mode
 ---------
 
 After you have tested your app and, if necessary, completed App Review, you can switch it to live mode. Switching your app to live mode does not make it automatically discoverable through [Facebook.com](https://www.facebook.com/) or any search engines.
 
-![facebook open Graph setup](https://help.percussion.com/Assets/help.percussion.com/widgets/facebook-widget-setup-img-5.png "facebook open Graph setup")\
+![facebook open Graph setup](images/facebook-widget-setup-img-5.png "facebook open Graph setup")\
 **How to Add Facebook Open Graph to your Pages**\
 There are a few steps that have to be taken to add Facebook Open Graph on your website, but they are reasonably simple.
 
 1) Create a new page to enable your Facebook widget .
 
-![facebook open Graph](https://help.percussion.com/Assets/help.percussion.com/widgets/facebook-widget-image-1.PNG "facebook open Graph")
+![facebook open Graph](images/facebook-widget-image-1.PNG "facebook open Graph")
 
 2) Open the Layout tab, select the Facebook widget.
 
 3) Select the configure icon to edit the Facebook widget properties.
 
-![facebook open Graph](https://help.percussion.com/Assets/help.percussion.com/widgets/facebook-widget-image-2.PNG "facebook open Graph configure properties")
+![facebook open Graph](images/facebook-widget-image-2.PNG "facebook open Graph configure properties")
 
 4) Click OK to save and close the configure widget properties window.
 
@@ -105,7 +105,7 @@ There are a few steps that have to be taken to add Facebook Open Graph on your w
 
 6) Open the Content tab, to edit the content configuration.
 
-![facebook open Graph content properties](https://help.percussion.com/Assets/help.percussion.com/widgets/facebook-widget-image-3.PNG "facebook open Graph content properties")
+![facebook open Graph content properties](images/facebook-widget-image-3.PNG "facebook open Graph content properties")
 
 7) Setup steps are done.
 
