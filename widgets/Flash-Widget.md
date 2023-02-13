@@ -12,7 +12,7 @@ As with any binary asset:
 Widget Configuration Properties
 -------------------------------
 
-![flash widget layout config](https://help.percussion.com/Assets/uploads/images/flash_widget_layout_config.JPG)
+![flash widget layout config](images/flash_widget_layout_config.JPG)
 
 **Height in pixels or percent** and **Width in pixels or percent** 
 
@@ -96,7 +96,7 @@ Enables you to choose whether or not your SWF file can call the JavaScript in th
 Flash Widget Editor
 -------------------
 
-![flash widget content config](https://help.percussion.com/Assets/uploads/images/flash_widget_content_config.JPG)
+![flash widget content config](images/flash_widget_content_config.JPG)
 
 **Link Text - Required**
 

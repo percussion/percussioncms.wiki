@@ -1,6 +1,6 @@
 The Poll Widget provides a quick and easy way to bring interactivity to any page on your site. Not only will it engage your visitors, but it is a valuable tool to collect feedback and data from your customers and prospects. Polls are automatically created as shared assets and are stored in the Assets/polls folder in the finder. 
 
-![poll_widget_layout_config](https://help.percussion.com/Assets/uploads/images/poll_widget_layout_config.JPG)
+![poll_widget_layout_config](images/poll_widget_layout_config.JPG)
 
 **Widget Configuration Properties**
 -----------------------------------
@@ -15,7 +15,7 @@ The poll submission options are:
 
 You can prevent users from seeing voting results by deselecting the "show view results link" field. 
 
-![poll_widget_content_config](https://help.percussion.com/Assets/uploads/images/poll_widget_content_config.JPG)
+![poll_widget_content_config](images/poll_widget_content_config.JPG)
 
 Widget Content
 --------------

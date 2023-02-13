@@ -2,7 +2,7 @@ The Image widget lets you place and edit an image on a page or template. You can
 
 1) Dragging and dropping an Image asset from the Finder onto the widget
 
-![](https://help.percussion.com/Assets/uploads/images/cui_AssestToWidget.JPG "dragdrop")
+![](images/cui_AssestToWidget.JPG "dragdrop")
 
 2) Uploading an image on your local computer through a control in the widget
 
@@ -10,7 +10,7 @@ When you upload an image into the widget, Percussion creates a shared Image asse
 
 When an image is uploaded, a thumbnail image is also created (but does not appear as a separate asset in the Finder). You can choose either to display the full-sized image or the thumbnail image on the template or page. 
 
-![image_widget_layout](https://help.percussion.com/Assets/uploads/images/image_widget_layout_config.JPG)
+![image_widget_layout](images/image_widget_layout_config.JPG)
 
 Widget Configuration Properties
 -------------------------------
@@ -24,7 +24,7 @@ Widget Configuration Properties
 
 **Title Override** - Title entered overrides the **Title Text** stored by the Image asset.
 
-![image_widget_content](https://help.percussion.com/Assets/uploads/images/image%20widget%20content%20configuration.PNG)
+![image_widget_content](images/image%20widget%20content%20configuration.PNG)
 
 Widget Editor
 -------------

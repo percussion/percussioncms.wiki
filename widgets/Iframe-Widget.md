@@ -3,7 +3,7 @@ The application at the specified URL generates the content of the widget. Theref
 
 Use this widget to embed output from remote web applications, such as those that run in PHP, ASP, or JSP.  You cannot see the results returned from the remote application while in edit mode. You must preview the page to see the page that includes the embedded PHP application.
 
-![iFrame Layout Configuration](https://help.percussion.com/Assets/uploads/images/iFrame-Layout-Tab.JPG "iFrame Layout Configuration")
+![iFrame Layout Configuration](images/iFrame-Layout-Tab.JPG "iFrame Layout Configuration")
 
 **Widget Configuration Properties**
 -----------------------------------

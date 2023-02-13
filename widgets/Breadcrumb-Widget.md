@@ -8,9 +8,9 @@ The Breadcrumb widget does not have an associated asset type or content editor. 
 
 In the example below for the Bright Voyage Site we can see the site's Navigation structure and the look of the breadcrumbs widget if the user had navigated to the "Before you Travel" page:
 
-![breadcrumbs nav example](https://help.percussion.com/Assets/uploads/images/CM1BreadcrumbExample.gif)
+![breadcrumbs nav example](images/CM1BreadcrumbExample.gif)
 
-![breadcrumbs nav path](https://help.percussion.com/Assets/uploads/images/CM1BreadcrumbNavPath.gif)
+![breadcrumbs nav path](images/CM1BreadcrumbNavPath.gif)
 
 ## Widget Configuration Properties
 
@@ -20,7 +20,7 @@ In the example below for the Bright Voyage Site we can see the site's Navigation
 
 **Separator** - Text box for entering the character string that appears between breadcrumbs.
 
-![breadcrumb layout config](https://help.percussion.com/Assets/uploads/images/breadcrumb_Layout_config.JPG)
+![breadcrumb layout config](images/breadcrumb_Layout_config.JPG)
 
 ## Widget Style Properties
 

@@ -28,7 +28,7 @@ Widget Configuration Properties (Layout Tab)
 
 **Link target** -- A text box in which you enter a value indicating how the page accessed by the link is opened. You can enter any valid value for the HTML Target attribute or a value that you have defined. Default is null.
 
-**![Post Date and Calendar Icon Screenshot](https://help.percussion.com/Assets/uploads/images/53-autolist-layoutupdates.png "Post Date and Calendar Icon")**
+**![Post Date and Calendar Icon Screenshot](images/53-autolist-layoutupdates.png "Post Date and Calendar Icon")**
 
 **Show Post Date **Will add the publish date for each item in the generated list. 
 
@@ -38,7 +38,7 @@ Widget Configuration Properties (Layout Tab)
 
 **Enable Calendar Icon: **Renders a block of html for displaying the post date in Calendar Icon form.
 
-![Calendar Icon](https://help.percussion.com/Assets/uploads/showcalicon.png "Calendar Icon")
+![Calendar Icon](showcalicon.png "Calendar Icon")
 
 * * * * *
 
@@ -57,7 +57,7 @@ ___
 
 **First published on or after** - The selected page must have been published to the site on or after this date. Click the calendar icon to open a calendar control. Select a month, day, and year using the calendar control, which appears as follows:
 
-![cuiCalendarControl](https://help.percussion.com/Assets/uploads/images/cuicalendarcontrol.gif)
+![cuiCalendarControl](images/cuicalendarcontrol.gif)
 
 Once you have selected a date, the calendar control automatically closes and the date appears in **First Published on or after**.
 

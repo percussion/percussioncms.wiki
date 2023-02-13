@@ -11,14 +11,14 @@ Widget Configuration Properties
 
 **Maximum Number** - Configure the maximum size of the category list.  If you choose the limit the list, it does not paginate. Instead, it truncates the list. 
 
-![category list layout config](https://help.percussion.com/Assets/uploads/images/category_list_layout_config.JPG)
+![category list layout config](images/category_list_layout_config.JPG)
 
 Widget Editor
 -------------
 
 The Widget content editor allows you to define the criteria that is used to display the category list. 
 
-![category list content config](https://help.percussion.com/Assets/uploads/images/category_list_content_config.JPG)
+![category list content config](images/category_list_content_config.JPG)
 
 **Title Contains** - Enter a string which is based on the Page title (browser title) of the content you may want to filter. **Note:** When the list is rendered the "Display title (link text)" will be shown.
 

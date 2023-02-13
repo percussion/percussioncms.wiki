@@ -1,6 +1,6 @@
 The jQuery widget provides the ability for the Template designer to add support for jQuery to a Percussion template, and to have fine control over the version of jQuery that is used on the published website. This is the recommended technique for adding jQuery to a template.  When Percussion's templating engine sees the jQuery widget on a template or page, the page will be rendered based on the settings configured in the layout properties of the widget.
 
-![Screenshot of the jQuery Layout tray](https://help.percussion.com/Assets/uploads/images/jquery-widget-layout-tray.png "JQuery Widget Layout Tray")
+![Screenshot of the jQuery Layout tray](images/jquery-widget-layout-tray.png "JQuery Widget Layout Tray")
 
 ### Updating Existing Templates to use the jQuery Widget
 
@@ -16,7 +16,7 @@ The jQuery widget provides the ability for the Template designer to add support 
 
 ### Layout Properties
 
-![Screen shot of jQuery Widget Layout Properties](https://help.percussion.com/Assets/uploads/images/jquery-widget-layout-properties.png "jQuery Widget Layout Properties")
+![Screen shot of jQuery Widget Layout Properties](images/jquery-widget-layout-properties.png "jQuery Widget Layout Properties")
 
 | **Property Name** | **Default Value** | **Description** |
 | jQuery location |

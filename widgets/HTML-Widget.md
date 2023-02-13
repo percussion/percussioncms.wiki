@@ -1,6 +1,6 @@
 The HTML Widget allows you to place your own HTML content fragment directly into a page. While other Percussion Widgets generate HTML based on the content you enter, the HTML Widget allows you to directly enter HTML, or paste in HTML from local or third party sources. When the page is rendered, the HTML fragment is also rendered. Note that the page already has **<!DOCTYPE>, \<HTML>, \<BODY>,** and **\<HEAD>** tags, so your HTML fragment should not include these tags or it may not render.
 
-![html content config](https://help.percussion.com/Assets/uploads/images/html_content_config.JPG)
+![html content config](images/html_content_config.JPG)
 
 You can use this widget in a variety of ways. Here are a few examples:
 

@@ -1,24 +1,24 @@
 The Form widget enables you to build a form to capture data from your website visitors. Forms can be used for a variety of purposes -- event registration, lead capturing, satisfaction surveys, etc. The forms editor is a simple visual tool that allows you to click and drag fields to include on the from including text fields, drop downs, date fields, and checkboxes. Forms are automatically saved as a shared assets in the Assets/forms folder in the Finder. 
 
-![cm1SampleFormDemo.gif](https://help.percussion.com/Assets/uploads/images/cm1SampleFormDemo.gif)
+![cm1SampleFormDemo.gif](images/cm1SampleFormDemo.gif)
 
 Creating a Form
 ---------------
 
 When you create a new form, a default shell form is created.  The Form Title is the labels that appears on the web page above the form. The Form Name is the file name as it would appear in the Finder. 
 
-![cm1FormWidgetEditorInitial.gif](https://help.percussion.com/Assets/uploads/images/cm1FormWidgetEditorInitial.gif)
+![cm1FormWidgetEditorInitial.gif](images/cm1FormWidgetEditorInitial.gif)
 
 You can then add form fields by selecting the "Form controls menu" button on the right of the screen. Fields can be arranged by dragging and dropping them in the order you would like.
 
-![Add Form Fields](https://help.percussion.com/Assets/uploads/images/AddFormFields.png "Add Fields")
+![Add Form Fields](images/AddFormFields.png "Add Fields")
 
 Styling Form Fields
 -------------------
 
 Clicking on the blue Pen icon in the top right corner of a form field allows you to edit the form details with custom text. In the editing mode you can click on the blue wrench icon to open the form styling menu where you can add **Id **and **Class** names to add additional styling from your CSS files. Your site Designer can help you add the proper Id and Class names to achieve the proper styling effects you desire. 
 
-![form styling css menu](https://help.percussion.com/Assets/uploads/images/form_styling_css_menu%20-1-.JPG)
+![form styling css menu](images/form_styling_css_menu%20-1-.JPG)
 
 This table lists the name and function of each control. Each control has a limitation on the number of characters. Currently this limit is 255 characters. Below the table is an annotated graphic of the registration form shown above. The registration form below the table shows how each control appears in rendered form on a web site or in preview mode.
 
@@ -51,7 +51,7 @@ To edit, enter text and apply bold, italic, or underline formatting. You can als
 | **reCaptcha** | A reCaptcha-bot filter. | The control requires a valid reCaptcha Site Key and provides several reCaptcha options.  It will block form submission if the user is detected to be a robot. | *This field is required. |
 | **Data Drop Down** | A list of widget types. | Can be used to select a widget configured for use with the [email form service](https://help.percussion.com/percussion-cm1/manage-content/widgets/form-widget-email/ "Email Form").  Most useful with the Person widget.  | None |
 
-![CM1SampleFormAnnotated.gif](https://help.percussion.com/Assets/uploads/images/CM1SampleFormAnnotated.gif)
+![CM1SampleFormAnnotated.gif](images/CM1SampleFormAnnotated.gif)
 
 Configuring Form Behavior
 -------------------------

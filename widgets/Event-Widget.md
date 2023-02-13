@@ -1,13 +1,13 @@
 The Event widget is a structured content type that includes description, location, and date fields to enable you to create an event posting. You can configure the widget so that it will only display those fields for which you have created content. If you omit any of the fields, they do not appear in the rendered event. For example, in the following graphic, the Summary, Location, and End date time fields were not filled and do not appear in the rendered content.
 
-![cuiEventRendered.gif](https://help.percussion.com/Assets/uploads/images/cuiEventRendered.gif)
+![cuiEventRendered.gif](images/cuiEventRendered.gif)
 
 Widget Configuration Properties
 -------------------------------
 
 You can control which fields appear in the event widget editor and the format of the date fields by clicking on the **Layout** tab and editing the configuration properties of the widget. The only required field for the event widget is the title field.
 
-![event widget layout config](https://help.percussion.com/Assets/uploads/images/event_widget_layout_config.JPG)
+![event widget layout config](images/event_widget_layout_config.JPG)
 
 You can choose to include or exclude any of the following fields :
 
@@ -36,7 +36,7 @@ Edit Widget Content
 
 Under the **Content** tab, contributors can fill in the available fields and post content into the rich text area at toe bottom. 
 
-![event widget content config](https://help.percussion.com/Assets/uploads/images/event_widget_content_config.JPG)
+![event widget content config](images/event_widget_content_config.JPG)
 
 ### Widget Style Properties
 

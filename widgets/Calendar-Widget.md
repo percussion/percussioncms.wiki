@@ -18,11 +18,11 @@ When creating a calendar, you have two display choices -- a full calendar or a m
 
 2) Open the **Layout** tab, select the **Calendar** widget.
 
-![calendar widget icon](https://help.percussion.com/Assets/uploads/images/cm1-calendar-widget.png)
+![calendar widget icon](images/cm1-calendar-widget.png)
 
 3) Select the **configure** icon to edit the calendar widget properties. Select the Calendar View to be **Full Calendar**.
 
-![calendar widget layout](https://help.percussion.com/Assets/uploads/images/calendar_widget_layout_config.JPG)
+![calendar widget layout](images/calendar_widget_layout_config.JPG)
 
 4) Click OK to save and close the configure widget properties window.
 
@@ -30,7 +30,7 @@ When creating a calendar, you have two display choices -- a full calendar or a m
 
 6) Open the Content tab, select the edit icon to edit the calendar widget content.
 
-![calendar widget content](https://help.percussion.com/Assets/uploads/images/calendar_widget_content_config.JPG)
+![calendar widget content](images/calendar_widget_content_config.JPG)
 
 7) Enter the Calendar title and name.
 
@@ -38,11 +38,11 @@ When creating a calendar, you have two display choices -- a full calendar or a m
 
 A shared calendar asset will be created in the **Assets** library under calendars.  If you are creating a mini version of the calendar also, the mini calendar should use the same asset as the full calendar.  By using the same shared asset, when an event page is added to the calendar it will be associated with both the mini and full calendar.
 
-![calendar widget asset](https://help.percussion.com/Assets/uploads/images/calendar_widget_asset_location.JPG)
+![calendar widget asset](images/calendar_widget_asset_location.JPG)
 
 9) In the **Content** tab, when you open the configuration settings and scroll down you will now see two additional sections. Under **Meta-data** you will see the calendar's Folder Path, and under **Site Impact** you will see which Pages and Templates are using this calendar. You can also use the **Actions** button to jump quickly to a page in the Finder window or open up a preview.
 
-![calendar widget content2](https://help.percussion.com/Assets/uploads/images/calendar_widget_content_config_2.JPG)
+![calendar widget content2](images/calendar_widget_content_config_2.JPG)
 
 **To create a mini calendar:**
 
@@ -68,13 +68,13 @@ A shared calendar asset will be created in the **Assets** library under calendar
 
 1) Create a new page to capture details about your event.
 
-![calendar widget event1](https://help.percussion.com/Assets/uploads/images/calendar_widget_add_event_1.JPG)
+![calendar widget event1](images/calendar_widget_add_event_1.JPG)
 
 2) Under **Content** tab, edit the meta-data.
 
 3) Expand the **Calendar** option.
 
-![calendar widget event2](https://help.percussion.com/Assets/uploads/images/calendar_widget_add_event_2.JPG)
+![calendar widget event2](images/calendar_widget_add_event_2.JPG)
 
 4) Choose a calendar.
 

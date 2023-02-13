@@ -32,7 +32,7 @@ In the following example, we are tracking a Campaign Source of **help**, a Campa
 
 When links to a file asset with those tracking tags are generated, the system will automatically add the click tracking tags.  When visitors click the File Asset link on your web site, you will then see those metrics in Google Analytics.
 
-![file widget content config](https://help.percussion.com/Assets/uploads/images/FileWidget.PNG)
+![file widget content config](images/FileWidget.PNG)
 
 Widget Style Properties
 -----------------------

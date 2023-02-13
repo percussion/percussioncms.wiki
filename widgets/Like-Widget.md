@@ -6,7 +6,7 @@ The "like" widget is a great way to receive feedback on the content of your page
 
 2) Open the Layout tab, select the like widget, and drag it to your page.
 
-![like_widget_drag_n_drop](https://help.percussion.com/Assets/uploads/images/like_widget_drag_n_drop.png)
+![like_widget_drag_n_drop](images/like_widget_drag_n_drop.png)
 
 3) Click Save to save the Layout.
 

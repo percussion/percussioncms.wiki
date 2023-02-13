@@ -2,7 +2,7 @@ The Image AutoList widget creates and displays an automated list of image assets
 
 The widget selects images according to filters that you define by entering values or selecting options in the **Criteria for List Creation** in the widget editor. 
 
-![image_auto_list_layout](https://help.percussion.com/Assets/uploads/images/image_auto_list_layout_config.JPG)
+![image_auto_list_layout](images/image_auto_list_layout_config.JPG)
 
 Widget Configuration Properties
 -------------------------------
@@ -38,7 +38,7 @@ Note that if you check this box, but an image asset's **Link title** field is 
 -   Current Window - (default) Image is shown in the same browser page.
 -   New Window - Image is shown in a new browser page.
 
-![image_auto_list_content](https://help.percussion.com/Assets/uploads/images/image_auto_list_content_config.JPG)
+![image_auto_list_content](images/image_auto_list_content_config.JPG)
 
 Widget Editor
 -------------
