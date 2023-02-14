@@ -36,4 +36,34 @@
 
 [JQuery](https://github.com/percussion/percussioncms/wiki/JQuery-Widget)
 
+[JQuery UI](https://github.com/percussion/percussioncms/wiki/JQuery-UI-Widget)
+
+[Like](https://github.com/percussion/percussioncms/wiki/Like-Widget)
+
+[Login](https://github.com/percussion/percussioncms/wiki/Login-Widget)
+
+[Navigation](https://github.com/percussion/percussioncms/wiki/Navigation-Widget)
+
+[Page Auto-List](https://github.com/percussion/percussioncms/wiki/Page-Auto-List-Widget)
+
+[Polls](https://github.com/percussion/percussioncms/wiki/Polls-Widget)
+
+[Registration](https://github.com/percussion/percussioncms/wiki/Registration-Widget)
+
+[Result](https://github.com/percussion/percussioncms/wiki/Result-Widget)
+
 [Rich Text](https://github.com/percussion/percussioncms/wiki/Rich-Text-Widget)
+
+[RSS](https://github.com/percussion/percussioncms/wiki/RSS-Widget)
+
+[Secure Login](https://github.com/percussion/percussioncms/wiki/Secure-Login-Widget)
+
+[Share This](https://github.com/percussion/percussioncms/wiki/Share-This-Widget)
+
+[Simple Text](https://github.com/percussion/percussioncms/wiki/Simple-Text-Widget)
+
+[Tag List](https://github.com/percussion/percussioncms/wiki/Tag-List-Widget)
+
+[Title](https://github.com/percussion/percussioncms/wiki/Title-Widget)
+
+[Twitter Summary Cards](https://github.com/percussion/percussioncms/wiki/Twitter-Summary-Cards-Widget)
