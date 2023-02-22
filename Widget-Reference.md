@@ -67,3 +67,25 @@
 [Title](https://github.com/percussion/percussioncms/wiki/Title-Widget)
 
 [Twitter Summary Cards](https://github.com/percussion/percussioncms/wiki/Twitter-Summary-Cards-Widget)
+
+##Directories
+
+[Directories Overview](https://github.com/percussion/percussioncms/wiki/Directories.md)
+
+[Directory Widget](https://github.com/percussion/percussioncms/wiki/Directory-Widget.md)
+
+[Department Widget](https://github.com/percussion/percussioncms/wiki/Department-Widget.md)
+
+[Organization Widget](https://github.com/percussion/percussioncms/wiki/Organization-Widget.md)
+
+[Person Widget](https://github.com/percussion/percussioncms/wiki/Person-Widget.md)
+
+##Community Widgets
+
+[Default Language Widget](https://github.com/percussion/percussioncms/wiki/Default-Language-Widget.md)
+
+[EMS Event-List Widget](https://github.com/percussion/percussioncms/wiki/EMS-Event-List-Widget.md)
+
+[Evergage Beacon Widget](https://github.com/percussion/percussioncms/wiki/Evergage-Beacon-Widget.md)
+
+[Local Language Widget](https://github.com/percussion/percussioncms/wiki/Local-Language-Widget.md)
