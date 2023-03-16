@@ -15,13 +15,13 @@
 4. Verify that your system java version is Java 1.8.  To do this, run `java -version`.  If it is not version 1.8, you can download the Amazon Corretto distribution of JRE 1.8 [here](https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html). **Note**: Make sure to complete this step before moving forward or the build will fail.
 5. Navigate using `cd` to the folder where you downloaded the perc-distribution-tree.jar and delivery-tier-distribution.jar files
 
-### To upgrade the **CMS**, run:
+To upgrade the **CMS**, run:
 
 * _Windows_: `java -jar perc-distribution-tree.jar C:\Path\To\CM1InstallationFolder`
 
 * _Linux_: `java -jar perc-distribution-tree.jar /path/to/CM1InstallationFolder`
 
-### Once that completes, to upgrade the **DTS**, run:
+Once that completes, to upgrade the **DTS**, run:
 
 * _Windows_: `java -jar delivery-tier-distribution.jar C:\Path\To\DTSInstallationFolder`
 
