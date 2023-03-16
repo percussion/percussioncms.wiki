@@ -27,13 +27,27 @@ Once that completes, to upgrade the **DTS**, run:
 
 * _Linux_: `java -jar delivery-tier-distribution.jar /path/to/CM1InstallationFolder`
 
-6. Install the Percussion CMS service and DTS service so these can run in the background. 
+6. Install the Percussion CMS service and PercussionProductionDTS service so these can run in the background. 
 
 
 * _Windows_: 
   * Navigate to the <Percussion-Install>\jetty\service folder in the command line
-  * Run `install-jetty-service.bat` 
+  * Run `install-jetty-service.bat install` to install the CMS service
+  * Hit enter if any prompts come up to choose the default options
+  * Navigate to the <Percussion-Install>\Deployment\Server folder 
+  * Run `DTSProductionService.bat install` to install the DTS service
+  * OPTIONAL: If you are using the Staging DTS, install the Staging service by navigating to the <Percussion-Install>\Staging\Deployment\Server folder and running `DTSStagingService.bat install`
 
 * _Linux_: 
   * Navigate to the <Percussion-Install>/jetty/service folder in the terminal
-  * Run `install-jetty-service.sh`
+  * Run `install-jetty-service.sh install`
+  * Hit enter if any prompts come up to choose the default options
+  * Navigate to the <Percussion-Install>/Deployment/Server folder 
+  * Run `DTSProductionService.sh install` to install the DTS service
+  * OPTIONAL: If you are using the Staging DTS, install the Staging service by navigating to the <Percussion-Install>/Staging/Deployment/Server folder and running `DTSStagingService.sh install`
+
+7. Running the services:  
+
+On Windows, there should be a PercussionProductionDTS and a PercussionCMS windows service.  You can start and stop the CMS using these services now.
+
+On Linux, there will be a PercussionCMS and PercussionProductionDTS service under /etc/init.d that should have been created by the shell scripts on step 6.
