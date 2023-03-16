@@ -54,3 +54,6 @@ On Linux, there will be a PercussionCMS and PercussionProductionDTS service unde
 
 # Enabling HTTPS
 See [Enabling HTTPS in PercussionCMS 8.x](https://github.com/percussion/percussioncms/wiki/Enabling-HTTPS-in-PercussionCMS-8.x)
+
+# Enabling LDAP authentication
+Your settings should have stayed the same for the LDAP configuration, but if LDAP users are not able to log in after the upgrade, you can try importing the server certificate from the LDAP server to the CMS.  You can add the certificate to the <Percussion-Install>/rxconfig/trusted_certificates folder in both Windows and Linux.  Then, simply restart the PercussionCMS service.
