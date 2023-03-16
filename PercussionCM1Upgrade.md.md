@@ -46,8 +46,8 @@ Once that completes, to upgrade the **DTS**, run:
   * Run `DTSProductionService.sh install` to install the DTS service
   * OPTIONAL: If you are using the Staging DTS, install the Staging service by navigating to the <Percussion-Install>/Staging/Deployment/Server folder and running `DTSStagingService.sh install`
 
-7. Running the services:  
+# Running the services:  
 
 On Windows, there should be a PercussionProductionDTS and a PercussionCMS windows service.  You can start and stop the CMS using these services now.
 
-On Linux, there will be a PercussionCMS and PercussionProductionDTS service under /etc/init.d that should have been created by the shell scripts on step 6.  You can start them with `systemctl start PercussionCMS` / `systemctl start PercussionProductionDTS` and stop them with `systemctl stop PercussionCMS` / `systemctl stop PercussionProductionDTS`
+On Linux, there will be a PercussionCMS and PercussionProductionDTS service under /etc/init.d that should have been created by the shell scripts on step 6 of the installation.  You can start them with `systemctl start PercussionCMS` / `systemctl start PercussionProductionDTS` and stop them with `systemctl stop PercussionCMS` / `systemctl stop PercussionProductionDTS`
