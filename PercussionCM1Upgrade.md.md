@@ -26,3 +26,14 @@ _Linux_: `java -jar perc-distribution-tree.jar /path/to/CM1InstallationFolder`
 _Windows_: `java -jar delivery-tier-distribution.jar C:\Path\To\DTSInstallationFolder`
 
 _Linux_: `java -jar delivery-tier-distribution.jar /path/to/CM1InstallationFolder`
+
+6. Install the Percussion CMS service and DTS service so these can run in the background. 
+
+
+_Windows_: 
+* Navigate to the <Percussion-Install>\jetty\service folder in the command line
+* Run `install-jetty-service.bat` 
+
+_Linux_: 
+* Navigate to the <Percussion-Install>/jetty/service folder in the terminal
+* Run `install-jetty-service.sh`
