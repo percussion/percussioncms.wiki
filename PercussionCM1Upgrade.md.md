@@ -23,4 +23,5 @@ _Linux_: `java -jar perc-distribution-tree.jar /path/to/CM1InstallationFolder`
 Once that completes, you can do the same to upgrade your **DTS** install, but with the delivery-tier-distribution.jar:
 
 _Windows_: `java -jar delivery-tier-distribution.jar C:\Path\To\DTSInstallationFolder`
+
 _Linux_: `java -jar delivery-tier-distribution.jar /path/to/CM1InstallationFolder`
