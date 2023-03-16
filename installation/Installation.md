@@ -29,7 +29,7 @@ The system must have a Java 1.8 or greater runtime installed and on the System p
 
 Percussion CMS 8.1 supports upgrade from the following products versions:
 
-* [Percussion Software - Rhythmyx 7.3.2 (latest patch applied)](/RhythmyxUpgrade.md)
-* [Percussion Software - CM1 5.3 SP1 - CM1 5.4](PercussionCM1Upgrade.md)
-* [Percussion Software - CMS 8.0.x](PercussionCMSUpgrade.md)
-* [Percussion CMS 8.1.x](PercussionCMSUpgrade.md)
+* [Percussion Software - Rhythmyx 7.3.2 (latest patch applied)](/RhythmyxUpgrade)
+* [Percussion Software - CM1 5.3 SP1 - CM1 5.4](PercussionCM1Upgrade)
+* [Percussion Software - CMS 8.0.x](PercussionCMSUpgrade)
+* [Percussion CMS 8.1.x](PercussionCMSUpgrade)
