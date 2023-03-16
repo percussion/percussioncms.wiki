@@ -18,6 +18,7 @@ _Linux_:  Run `pgrep java` or `ps aux | grep java` and kill the services if they
 * To upgrade the **CMS**, run:
 
 _Windows_: `java -jar perc-distribution-tree.jar C:\Path\To\CM1InstallationFolder`
+
 _Linux_: `java -jar perc-distribution-tree.jar /path/to/CM1InstallationFolder`
 
 * Once that completes, to upgrade the **DTS**, run:
