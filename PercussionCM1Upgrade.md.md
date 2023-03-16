@@ -17,8 +17,8 @@ Linux:  Run `pgrep java` or `ps aux | grep java` and kill the services if they a
 
 To upgrade the **CMS**, run:
 
-`java -jar **perc-distribution-tree.jar** C:\Path\To\CM1InstallationFolder`
+`java -jar perc-distribution-tree.jar C:\Path\To\CM1InstallationFolder`
 
 Once that completes, you can do the same to upgrade your **DTS** install, but with the delivery-tier-distribution.jar:
 
-`java -jar **delivery-tier-distribution.jar** C:\Path\To\DTSInstallationFolder`
+`java -jar delivery-tier-distribution.jar C:\Path\To\DTSInstallationFolder`
