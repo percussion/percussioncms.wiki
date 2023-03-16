@@ -10,6 +10,7 @@
 Windows: Check Task manager for any Java processes and click End Task
 
 Linux:  Run `pgrep java` or `ps aux | grep java` and kill the services if they are running from the Percussion folder
+
 3. Open the command line or terminal.  On windows, make sure to run this as Administrator.
 4. Verify that your system java version is Java 1.8.  To do this, run `java -version`.  If it is not version 1.8, you can download the Amazon Corretto distribution of JRE 1.8 [here](https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html).  Make sure to complete this step before moving forward or the build will fail.
 5. Navigate using `cd` to the folder where you downloaded the perc-distribution-tree.jar and delivery-tier-distribution.jar files
