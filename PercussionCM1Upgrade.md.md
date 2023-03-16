@@ -1,9 +1,9 @@
-#Prerequisites
+# Prerequisites
 * Must be on the latest 5.3 patch (Version 5315_2020527)
 * If using the scriptable installer - Java 1.8 must be installed in order to run the JAR files
 * Download the perc-distribution-tree.jar and delivery-tier-distribution.jar from the [Releases page](https://github.com/percussion/percussioncms/releases/tag/v8.1.2)
 
-#To Install:
+# To Install:
 1. Shut down all Percussion services.  There will be a Production DTS, an optional Staging DTS, and a CM1 service that need to be shut down.
 2. Verify that there are no Java services running:
 
