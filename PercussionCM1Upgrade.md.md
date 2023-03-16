@@ -1,6 +1,6 @@
 # Prerequisites
-* Must be on the latest 5.3 patch (Version 5315_2020527)
-* If using the scriptable installer - Java 1.8 must be installed in order to run the JAR files
+* Must be on the latest 5.3 patch, Version 5315_2020527.  Downloadable [here](https://support.percussion.com/portal/en/kb/articles/percussion-cm1-5-3-service-release-1-updated-6-16-2020)
+* Java 1.8 must be installed in order to run the installation JAR files
 * Download the perc-distribution-tree.jar and delivery-tier-distribution.jar from the [Releases page](https://github.com/percussion/percussioncms/releases/tag/v8.1.2)
 
 # To Install:
