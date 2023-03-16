@@ -27,7 +27,9 @@ Once that completes, to upgrade the **DTS**, run:
 
 * _Linux_: `java -jar delivery-tier-distribution.jar /path/to/CM1InstallationFolder`
 
-6. Install the Percussion CMS service and PercussionProductionDTS service so these can run in the background. 
+6. Make sure the Percussion/**JRE**/ folder contains an installation of JRE 1.8.  If not, you can either sym-link this path to your system JRE folder, or copy in a full JRE 1.8 installation into the Percussion folder, then rename it to "JRE".  If the directory structure is correct, you should have the java executable under Percussion/JRE/bin/java.
+
+7. Install the Percussion CMS service and PercussionProductionDTS service so these can run in the background. 
 
 
 * _Windows_: 
