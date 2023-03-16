@@ -51,3 +51,6 @@ Once that completes, to upgrade the **DTS**, run:
 On Windows, there should be a PercussionProductionDTS and a PercussionCMS windows service.  You can start and stop the CMS using these services now.
 
 On Linux, there will be a PercussionCMS and PercussionProductionDTS service under /etc/init.d that should have been created by the shell scripts on step 6 of the installation.  You can start them with `systemctl start PercussionCMS` / `systemctl start PercussionProductionDTS` and stop them with `systemctl stop PercussionCMS` / `systemctl stop PercussionProductionDTS`
+
+# Enabling HTTPS
+See [Enabling HTTPS in PercussionCMS 8.x](https://github.com/percussion/percussioncms/wiki/Enabling-HTTPS-in-PercussionCMS-8.x)
