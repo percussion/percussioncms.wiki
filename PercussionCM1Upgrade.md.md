@@ -31,20 +31,20 @@ Once that completes, to upgrade the **DTS**, run:
 
 
 * _Windows_: 
-  * Navigate to the <Percussion-Install>\jetty\service folder in the command line
+  * Navigate to the Percussion\jetty\service folder in the command line
   * Run `install-jetty-service.bat install` to install the CMS service
   * Hit enter if any prompts come up to choose the default options
-  * Navigate to the <Percussion-Install>\Deployment\Server folder 
+  * Navigate to the Percussion\Deployment\Server folder 
   * Run `DTSProductionService.bat install` to install the DTS service
-  * OPTIONAL: If you are using the Staging DTS, install the Staging service by navigating to the <Percussion-Install>\Staging\Deployment\Server folder and running `DTSStagingService.bat install`
+  * OPTIONAL: If you are using the Staging DTS, install the Staging service by navigating to the Percussion\Staging\Deployment\Server folder and running `DTSStagingService.bat install`
 
 * _Linux_: 
-  * Navigate to the <Percussion-Install>/jetty/service folder in the terminal
+  * Navigate to the Percussion/jetty/service folder in the terminal
   * Run `install-jetty-service.sh install`
   * Hit enter if any prompts come up to choose the default options
-  * Navigate to the <Percussion-Install>/Deployment/Server folder 
+  * Navigate to the Percussion/Deployment/Server folder 
   * Run `DTSProductionService.sh install` to install the DTS service
-  * OPTIONAL: If you are using the Staging DTS, install the Staging service by navigating to the <Percussion-Install>/Staging/Deployment/Server folder and running `DTSStagingService.sh install`
+  * OPTIONAL: If you are using the Staging DTS, install the Staging service by navigating to the Percussion/Staging/Deployment/Server folder and running `DTSStagingService.sh install`
 
 # Running the services:  
 
@@ -56,4 +56,4 @@ On Linux, there will be a PercussionCMS and PercussionProductionDTS service unde
 See [Enabling HTTPS in PercussionCMS 8.x](https://github.com/percussion/percussioncms/wiki/Enabling-HTTPS-in-PercussionCMS-8.x)
 
 # Enabling LDAP authentication
-Your settings should have stayed the same for the LDAP configuration, but if LDAP users are not able to log in after the upgrade, you can try importing the server certificate from the LDAP server to the CMS.  You can add the certificate to the <Percussion-Install>/rxconfig/trusted_certificates folder in both Windows and Linux.  Then, simply restart the PercussionCMS service.
+Your settings should have stayed the same for the LDAP configuration, but if LDAP users are not able to log in after the upgrade, you can try importing the server certificate from the LDAP server to the CMS.  You can add the certificate to the Percussion/rxconfig/trusted_certificates folder in both Windows and Linux.  Then, simply restart the PercussionCMS service.
