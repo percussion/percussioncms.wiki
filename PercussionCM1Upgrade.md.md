@@ -50,4 +50,4 @@ Once that completes, to upgrade the **DTS**, run:
 
 On Windows, there should be a PercussionProductionDTS and a PercussionCMS windows service.  You can start and stop the CMS using these services now.
 
-On Linux, there will be a PercussionCMS and PercussionProductionDTS service under /etc/init.d that should have been created by the shell scripts on step 6.
+On Linux, there will be a PercussionCMS and PercussionProductionDTS service under /etc/init.d that should have been created by the shell scripts on step 6.  You can start them with `systemctl start PercussionCMS` / `systemctl start PercussionProductionDTS` and stop them with `systemctl stop PercussionCMS` / `systemctl stop PercussionProductionDTS`
