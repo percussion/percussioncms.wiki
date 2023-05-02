@@ -1,4 +1,4 @@
-![Themes](images/-cm1/themes.png)
+![Themes](images/themes.png)
 -------------------------------------------------------------------------------------
 
 [Themes](https://github.com/percussion/percussioncms/wiki/Themes)
@@ -6,7 +6,7 @@
 
 Percussion uses standard CSS-based Web design, so site design is possible using only CSS. A theme is simply a standard CSS file saved into the theme directory on the Percussion server. Each theme directory may contain other theme related files such as images and other CSS files that are referenced by the theme CSS file.
 
-![Templates](images/-cm1/templates.png)
+![Templates](images/templates.png)
 -----------------------------------------------------------------------------------------------
 
 [Templates](https://github.com/percussion/percussioncms/wiki/Templates)
