@@ -1,4 +1,4 @@
-![Themes](https://help.percussion.com/Assets/uploads/images/SelectTheme.png "Themes")
+![Themes](images/-cm1/themes.png)
 -------------------------------------------------------------------------------------
 
 [Themes](https://github.com/percussion/percussioncms/wiki/Themes)
@@ -6,7 +6,7 @@
 
 Percussion uses standard CSS-based Web design, so site design is possible using only CSS. A theme is simply a standard CSS file saved into the theme directory on the Percussion server. Each theme directory may contain other theme related files such as images and other CSS files that are referenced by the theme CSS file.
 
-![Templates](https://help.percussion.com/Assets/uploads/images/Templates_20_1_.png "Templates")
+![Templates](images/-cm1/templates.png)
 -----------------------------------------------------------------------------------------------
 
 [Templates](https://github.com/percussion/percussioncms/wiki/Templates)
@@ -14,7 +14,7 @@ Percussion uses standard CSS-based Web design, so site design is possible using 
 
 A template defines the look and feel of a set of pages. All pages in Percussion are created from a template. Templates allow designers and users to organize and assign the two major design objects: regions and widgets. Regions create the layout or "wireframe" of the design, while widgets allow specific content and interactive functions to be placed into the layout. Each template can link to one theme.
 
-![Navigation Tree](https://help.percussion.com/Assets/uploads/images/NavigationTree.png "Navigation Tree")
+![Navigation Tree](images/navigation.png)
 ----------------------------------------------------------------------------------------------------------
 
 [Navigation and Site Architecture](https://github.com/percussion/percussioncms/wiki/Navigation)
