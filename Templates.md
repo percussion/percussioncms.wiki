@@ -1,6 +1,3 @@
-Templates
-=========
-
 A template defines the look and feel of a set of pages. All pages in Percussion are created from a template. Templates allow designers and users to create the layout or "wireframe" of the design, as well as to assign the content and content types that will be displayed or allowed on the page.  
 
 Templates control the degree of freedom any given editor of a page will have to edit content or to add or modify widgets. The more specificity defined on the template, the more constraints that are placed on the content editor. A balance of consistency versus supportabilty must be struck. A very specific template can force consistency on content contributors but can result in a large number of templates to maintain.
