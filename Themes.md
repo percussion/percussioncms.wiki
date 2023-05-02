@@ -1,6 +1,3 @@
-Themes
-======
-
 The appearance and behavior of the pages in your site is are defined by the themes you assign to it. A theme is a set of cascading stylesheets (CSS), images, and JavaScript files. By associating a theme to a template, you control the look and feel of the pages associated to the template. Theme styles can be overwritten at the page or template level by inserting local or inline style changes. 
 
 Typical design practice is to use one theme per site, so that the site has a consistent look and feel across all pages. However, themes are associated directly only to templates, so it is possible for a site to use multiple themes in order to support a different look and feel in different areas of the site.
